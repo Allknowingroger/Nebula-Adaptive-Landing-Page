@@ -1,0 +1,5 @@
+{
+  "name": "Nebula Adaptive Landing Page",
+  "description": "A conversion-optimized landing page that dynamically rewrites its copy, value propositions, and visuals using Gemini based on simulated user signals (referrer, search intent, device).",
+  "requestFramePermissions": []
+}
